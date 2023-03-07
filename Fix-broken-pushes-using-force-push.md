@@ -1,7 +1,7 @@
 We use a heirarchy of sub-repos in our codebase. Our structure looks like:
 > `website`
-> > `theshold-scientist`
-> > > `experiment`
+> > `experiment (theshold-scientist)`
+> > > `threshold`
 > > > > `psychojs`
 
 This adds a bit of complexity to our system, and comes with additional requirements when pushing changes to ensure each level of the heirarchy references the correct subreposity. That is, it's not enough to ensure that you're referencing the current remote head of `website` when pushing changes to `website`; you need to ensure that the reference to `threshold-scientist` is pointing to the current remote head of that repo, and likewise with `experiment`.
