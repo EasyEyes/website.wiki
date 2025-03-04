@@ -1,7 +1,7 @@
 # WORK IN PROGRESS
 
 # Motivation
-We deploy our site with Netlify, and use Netlify 
+We deploy our site with Netlify, and use Netlify Functions to do things like integrate with Prolific. To take advantage of these edge functions locally, use the Netlify CLI.
 
 # Setup
 1. Install the Netlify CLI (https://docs.netlify.com/cli/get-started/#installation)
